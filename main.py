@@ -1,4 +1,4 @@
-"""Write the one-line entry: eleven years of the same walk home."""
+"""Write the one-line entry: eleven years, same song, same walk home."""
 
 import os
 
